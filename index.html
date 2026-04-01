@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>Press Kit — Cara A. Brown, MBA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --black:  #0d0d0b;
+  --white:  #f6f5f1;
+  --off:    #efede8;
+  --mid:    #888680;
+  --rule:   #dddad3;
+  --ink:    #1e1e1c;
+  --navy:   #1a2744;
+  --accent: #2a4080;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Outfit', sans-serif; background: #7a7975; -webkit-font-smoothing: antialiased; color: var(--ink); }
+
+.print-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 999;
+  background: var(--navy); padding: 11px 36px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.print-bar p { font-size: 12px; color: rgba(246,245,241,.6); font-weight: 300; }
+.print-bar p strong { color: var(--white); font-weight: 600; }
+.btn-print { background: var(--white); color: var(--black); font-family: 'Outfit', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 9px 24px; border: none; cursor: pointer; }
+
+.doc { padding: 56px 0 48px; display: flex; flex-direction: column; align-items: center; gap: 32px; }
+.page { width: 8.5in; height: 11in; box-shadow: 0 8px 48px rgba(0,0,0,.38); display: flex; flex-direction: column; overflow: hidden; page-break-after: always; background: var(--off); }
+.page:last-child { page-break-after: avoid; }
+
+/* ATOMS */
+.abar { height: 3px; background: var(--accent); flex-shrink: 0; }
+.ey { display: block; font-size: 6.5pt; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: .06in; margin-bottom: .09in; }
+.ey.lt { color: rgba(246,245,241,.45); border-bottom-color: rgba(221,218,211,.22); }
+.bc { font-size: 8.5pt; font-weight: 400; color: var(--ink); line-height: 1.72; }
+.bc strong { font-weight: 600; color: var(--black); }
+.bc + .bc { margin-top: .08in; }
+.qb { border-left: 3px solid var(--accent); padding: .1in .13in; background: rgba(42,64,128,.07); }
+.qt { font-family: 'EB Garamond', serif; font-size: 11.5pt; font-style: italic; color: var(--ink); line-height: 1.55; margin-bottom: .07in; }
+.qa { font-size: 7pt; font-weight: 600; color: var(--accent); letter-spacing: .05em; }
+.srow { display: flex; gap: 2px; background: var(--rule); flex-shrink: 0; }
+.sc { flex: 1; background: var(--navy); padding: .14in .08in; text-align: center; }
+.sn { display: block; font-family: 'EB Garamond', serif; font-size: 24pt; font-weight: 500; color: var(--white); line-height: 1; margin-bottom: .04in; }
+.sl { display: block; font-size: 6pt; font-weight: 400; text-transform: uppercase; letter-spacing: .06em; color: rgba(246,245,241,.5); line-height: 1.5; }
+.pfoot { background: var(--black); padding: .075in .55in; display: flex; justify-content: space-between; flex-shrink: 0; }
+.pfoot span { font-size: 6.5pt; font-weight: 300; letter-spacing: .06em; color: rgba(246,245,241,.28); }
+.al { list-style: none; display: flex; flex-direction: column; gap: .07in; }
+.al li { font-size: 8pt; color: var(--ink); line-height: 1.6; padding-left: .16in; position: relative; }
+.al li::before { content: '—'; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag { font-size: 6.5pt; font-weight: 500; color: var(--ink); padding: 3px 9px; border: 1px solid var(--rule); }
+.outrow { background: var(--navy); padding: .09in .3in .1in .4in; display: flex; flex-direction: column; gap: .05in; flex-shrink: 0; }
+.outlabel { font-size: 6pt; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: rgba(246,245,241,.3); }
+.outpills { display: flex; gap: 4px; flex-wrap: wrap; }
+.pill { font-size: 6.5pt; font-weight: 500; color: var(--white); padding: 3px 8px; border: 1px solid rgba(246,245,241,.22); white-space: nowrap; letter-spacing: .03em; }
+
+/* CTX TABLE */
+.ctx { display: flex; flex-direction: column; gap: .07in; }
+.ctx-row { display: flex; gap: .08in; }
+.ctx-l { font-size: 6.5pt; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--mid); min-width: .75in; flex-shrink: 0; padding-top: .015in; }
+.ctx-v { font-size: 8pt; font-weight: 400; color: var(--ink); line-height: 1.55; }
+
+/* PAGE 1 */
+.cover-hdr { background: var(--black); padding: .32in .55in .28in; flex-shrink: 0; }
+.cover-kicker { font-size: 7pt; font-weight: 600; letter-spacing: .34em; text-transform: uppercase; color: rgba(246,245,241,.32); margin-bottom: .1in; }
+.cover-name { font-family: 'EB Garamond', serif; font-size: 44pt; font-weight: 400; color: var(--white); line-height: 1; letter-spacing: -.01em; margin-bottom: .05in; }
+.cover-title { font-size: 9pt; font-weight: 300; color: rgba(246,245,241,.42); letter-spacing: .13em; text-transform: uppercase; margin-bottom: .14in; }
+.cover-rule { height: 1px; background: rgba(221,218,211,.15); margin-bottom: .14in; }
+.cover-lead { font-size: 9.5pt; font-weight: 300; color: rgba(246,245,241,.7); line-height: 1.72; max-width: 6.2in; }
+.cover-lead strong { font-weight: 500; color: rgba(246,245,241,.9); }
+.cover-body { flex: 1; display: flex; gap: 2px; background: var(--rule); min-height: 0; }
+.cover-col-l { flex: 1.4; background: var(--white); padding: .2in .22in .18in .55in; display: flex; flex-direction: column; gap: .14in; }
+.cover-col-r { flex: 1; background: var(--off); padding: .2in .22in .18in .22in; display: flex; flex-direction: column; gap: .14in; }
+.profile-box { background: var(--navy); display: flex; align-items: stretch; overflow: hidden; flex-shrink: 0; }
+.profile-img-ph { width: 1.05in; height: 1.05in; background: rgba(246,245,241,.06); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.profile-img-ph span { font-size: 6.5pt; font-weight: 300; color: rgba(246,245,241,.3); letter-spacing: .06em; text-align: center; line-height: 1.6; }
+.profile-text { padding: .14in .16in; flex: 1; }
+.profile-name-sm { font-size: 8pt; font-weight: 600; color: var(--white); margin-bottom: .04in; }
+.profile-bio-sm { font-size: 7.5pt; font-weight: 300; color: rgba(246,245,241,.52); line-height: 1.6; }
+
+/* PAGE 2 */
+.bio-hdr { background: var(--navy); padding: .2in .55in; flex-shrink: 0; }
+.bio-pg-label { font-size: 6.5pt; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: rgba(246,245,241,.3); margin-bottom: .08in; }
+.bio-hdr-name { font-family: 'EB Garamond', serif; font-size: 22pt; font-weight: 400; color: var(--white); line-height: 1.1; margin-bottom: .05in; }
+.bio-hdr-sub { font-size: 8.5pt; font-weight: 300; color: rgba(246,245,241,.45); letter-spacing: .06em; }
+.bio-body { flex: 1; display: flex; gap: 2px; background: var(--rule); min-height: 0; }
+.bio-col-l { flex: 1.5; background: var(--white); padding: .2in .22in .18in .55in; display: flex; flex-direction: column; gap: .14in; overflow: hidden; }
+.bio-col-r { flex: 1; background: var(--off); padding: .2in .22in .18in .22in; display: flex; flex-direction: column; gap: .14in; overflow: hidden; }
+.headshot-ph { width: 100%; background: var(--rule); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .06in; height: 2in; }
+.headshot-ph span { font-size: 7pt; color: var(--mid); letter-spacing: .06em; }
+
+/* PAGE 3 */
+.work-hdr { background: var(--black); padding: .18in .55in .16in; flex-shrink: 0; }
+.work-hdr-kicker { font-size: 6.5pt; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: var(--accent); margin-bottom: .06in; }
+.work-hdr-title { font-family: 'EB Garamond', serif; font-size: 22pt; font-weight: 400; color: var(--white); line-height: 1.1; }
+.work-hdr-sub { font-size: 8.5pt; font-weight: 300; color: rgba(246,245,241,.42); margin-top: .05in; }
+.work-grid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr 1fr; gap: 2px; background: var(--rule); min-height: 0; }
+.wc { display: flex; flex-direction: column; gap: .06in; padding: .14in .2in; overflow: hidden; }
+.wc.white { background: var(--white); }
+.wc.off { background: var(--off); }
+.wc.dark { background: var(--navy); }
+.wc-client { font-size: 6pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.wc-client.lt { color: rgba(246,245,241,.4); }
+.wc-title { font-size: 9pt; font-weight: 600; color: var(--black); line-height: 1.25; }
+.wc-title.lt { color: var(--white); }
+.wc-desc { font-size: 7.5pt; font-weight: 300; color: var(--ink); line-height: 1.65; }
+.wc-desc.lt { color: rgba(246,245,241,.58); }
+.wc-outcome { margin-top: auto; font-size: 6.5pt; font-weight: 600; color: var(--accent); letter-spacing: .04em; padding-top: .06in; border-top: 1px solid var(--rule); }
+.wc-outcome.lt { border-top-color: rgba(221,218,211,.18); color: rgba(246,245,241,.4); }
+
+/* PAGE 4 */
+.media-hdr { background: var(--accent); padding: .18in .55in; flex-shrink: 0; }
+.media-hdr-kicker { font-size: 6.5pt; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: rgba(246,245,241,.42); margin-bottom: .06in; }
+.media-hdr-title { font-family: 'EB Garamond', serif; font-size: 22pt; font-weight: 400; color: var(--white); line-height: 1.1; }
+.media-body { flex: 1; display: flex; gap: 2px; background: var(--rule); min-height: 0; }
+.media-col-l { flex: 1.3; background: var(--white); padding: .2in .22in .18in .55in; display: flex; flex-direction: column; gap: .14in; overflow: hidden; }
+.media-col-r { flex: 1; background: var(--off); padding: .2in .22in .18in .22in; display: flex; flex-direction: column; gap: .14in; overflow: hidden; }
+.st { display: flex; flex-direction: column; gap: .03in; border-bottom: 1px solid var(--rule); padding-bottom: .09in; }
+.st:last-child { border-bottom: none; padding-bottom: 0; }
+.st-title { font-size: 8.5pt; font-weight: 600; color: var(--black); }
+.st-desc { font-size: 7.5pt; font-weight: 300; color: var(--ink); line-height: 1.6; }
+.st-tag { font-size: 6pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-top: .02in; }
+.pi { display: flex; flex-direction: column; gap: .03in; border-bottom: 1px solid var(--rule); padding-bottom: .09in; }
+.pi:last-child { border-bottom: none; padding-bottom: 0; }
+.pi-outlet { font-size: 6pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--mid); }
+.pi-hed { font-size: 8pt; font-weight: 500; color: var(--black); line-height: 1.4; }
+.pi-note { font-size: 7pt; font-weight: 300; color: var(--mid); line-height: 1.5; }
+.contact-block { background: var(--navy); padding: .14in .18in; display: flex; flex-direction: column; gap: .08in; }
+.cb-label { font-size: 6pt; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: rgba(246,245,241,.3); }
+.cb-name { font-size: 9pt; font-weight: 600; color: var(--white); }
+.cb-links { display: flex; flex-direction: column; gap: .04in; }
+.cb-row { display: flex; gap: .08in; align-items: baseline; }
+.cb-type { font-size: 6pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(246,245,241,.3); min-width: .65in; }
+.cb-val { font-size: 7.5pt; font-weight: 400; color: rgba(246,245,241,.68); }
+.assets-note { background: rgba(42,64,128,.08); border-left: 3px solid var(--accent); padding: .1in .12in; }
+.an-label { font-size: 6.5pt; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); margin-bottom: .06in; }
+.an-text { font-size: 7.5pt; font-weight: 300; color: var(--ink); line-height: 1.6; }
+
+@media print {
+  @page { size: letter; margin: 0; }
+  body { background: none; }
+  .print-bar { display: none !important; }
+  .doc { padding: 0; gap: 0; }
+  .page { box-shadow: none; }
+}
+</style>
+</head>
+<body>
+<div class="print-bar">
+  <p><strong>Press Kit</strong> — Cara A. Brown, MBA &nbsp;·&nbsp; Chrome → Print → Background graphics on · Margins: None</p>
+  <button class="btn-print" onclick="window.print()">Save as PDF</button>
+</div>
+
+<div class="doc">
+
+<!-- PAGE 1 — COVER -->
+<div class="page">
+  <div class="abar"></div>
+  <div class="cover-hdr">
+    <div class="cover-kicker">Press Kit &nbsp;·&nbsp; 2025</div>
+    <div class="cover-name">Cara A. Brown, MBA</div>
+    <div class="cover-title">Design Strategist &nbsp;·&nbsp; Service Designer &nbsp;·&nbsp; Executive Advisor</div>
+    <div class="cover-rule"></div>
+    <p class="cover-lead">Cara A. Brown works at the intersection of <strong>enterprise systems, human experience, and organizational change.</strong> With a CCA Design MBA and 15+ years of cross-sector practice, she has guided Fortune 500 logistics operations, advised C-suite leaders through a <strong>$16B merger integration,</strong> secured <strong>$500K in nonprofit funding,</strong> and shaped emerging cultural institutions for national reach.</p>
+  </div>
+  <div class="srow">
+    <div class="sc"><span class="sn">$16B</span><span class="sl">M&amp;A integration<br>advisory scope</span></div>
+    <div class="sc"><span class="sn">$500K</span><span class="sl">Grant secured<br>EOYDC / New Era</span></div>
+    <div class="sc"><span class="sn">15 yrs</span><span class="sl">Cultural enterprise<br>Lamont Bishop</span></div>
+    <div class="sc"><span class="sn">6+</span><span class="sl">Sectors: enterprise<br>to civic</span></div>
+  </div>
+  <div class="cover-body">
+    <div class="cover-col-l">
+      <div class="profile-box">
+        <div class="profile-img-ph"><span>Headshot<br>goes here</span></div>
+        <div class="profile-text">
+          <div class="profile-name-sm">Cara A. Brown, MBA</div>
+          <div class="profile-bio-sm">Design Strategist &amp; Service Designer based in Oakland, CA. Available nationally and remotely for enterprise engagements, speaking, and advisory work.</div>
+        </div>
+      </div>
+      <div>
+        <span class="ey">At a Glance</span>
+        <div class="ctx">
+          <div class="ctx-row"><span class="ctx-l">Education</span><span class="ctx-v">MBA, Design Strategy · California College of the Arts</span></div>
+          <div class="ctx-row"><span class="ctx-l">Sectors</span><span class="ctx-v">Enterprise logistics, M&amp;A, nonprofit, civic, cultural, consumer brand</span></div>
+          <div class="ctx-row"><span class="ctx-l">Client range</span><span class="ctx-v">Fortune 500 through early-stage; C-suite to community</span></div>
+          <div class="ctx-row"><span class="ctx-l">Location</span><span class="ctx-v">Oakland, CA · Available nationally and remotely</span></div>
+          <div class="ctx-row"><span class="ctx-l">Consulting</span><span class="ctx-v">CLARITY — getclarity.consulting</span></div>
+          <div class="ctx-row"><span class="ctx-l">Portfolio</span><span class="ctx-v">caraabrown.com</span></div>
+        </div>
+      </div>
+      <div class="qb">
+        <p class="qt">"My practice lives in the space between what an organization says it does and what people actually experience. That gap is where the most important design work happens."</p>
+        <span class="qa">— Cara A. Brown, MBA</span>
+      </div>
+    </div>
+    <div class="cover-col-r">
+      <div>
+        <span class="ey">Core Capabilities</span>
+        <div class="tags">
+          <span class="tag">Service Design</span><span class="tag">Journey Mapping</span><span class="tag">Systems Thinking</span><span class="tag">Executive Advisory</span><span class="tag">M&amp;A Integration</span><span class="tag">Change Management</span><span class="tag">Research &amp; Synthesis</span><span class="tag">Design Strategy</span><span class="tag">Brand Architecture</span><span class="tag">Workshop Facilitation</span><span class="tag">Social Impact</span><span class="tag">Civic Innovation</span><span class="tag">Org Design</span><span class="tag">Stakeholder Alignment</span><span class="tag">P2P Fundraising</span>
+        </div>
+      </div>
+      <div>
+        <span class="ey">What She's Known For</span>
+        <ul class="al">
+          <li>Embedding inside complex organizations to redesign how systems actually work</li>
+          <li>Bridging research, strategy, and implementation — from executive framing to field deployment</li>
+          <li>Making abstract organizational problems visible and solvable for leadership</li>
+          <li>Building durable tools and methods that outlast the engagement</li>
+          <li>Cross-sector fluency: as comfortable in a C-suite as in a community center</li>
+        </ul>
+      </div>
+      <div>
+        <span class="ey">Available For</span>
+        <ul class="al">
+          <li>Embedded design strategy engagements</li>
+          <li>M&amp;A integration advisory</li>
+          <li>Speaking &amp; keynote (see pg. 4)</li>
+          <li>Workshop design &amp; facilitation</li>
+          <li>Nonprofit strategy &amp; P2P fundraising design</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="pfoot"><span>Cara A. Brown, MBA · Press Kit 2025</span><span>Page 1 of 4 · caraabrown.com</span></div>
+</div>
+
+<!-- PAGE 2 — BIOGRAPHY -->
+<div class="page">
+  <div class="abar"></div>
+  <div class="bio-hdr">
+    <div class="bio-pg-label">Biography &amp; Background</div>
+    <div class="bio-hdr-name">A designer who builds from the inside out.</div>
+    <div class="bio-hdr-sub">Full biography · Short bio · Professional background</div>
+  </div>
+  <div class="bio-body">
+    <div class="bio-col-l">
+      <div>
+        <span class="ey">Full Biography</span>
+        <p class="bc">Cara A. Brown, MBA is a Design Strategist and Service Designer whose practice centers on making complex systems work better for the people inside them — and the people they serve. Over 15+ years, she has partnered with Fortune 500 corporations, government agencies, nonprofits, and cultural institutions to diagnose systemic friction, design operational and experiential solutions, and build the internal infrastructure to sustain change.</p>
+        <p class="bc">Cara holds an MBA in Design Strategy from California College of the Arts — a degree that sits at the intersection of business, design, and social systems. That foundation shapes how she works: rigorously analytical, deeply human-centered, and always oriented toward outcomes that matter at scale.</p>
+        <p class="bc">Her enterprise work includes a multi-year engagement with <strong>Kroger</strong> where she led service design research and redesign efforts for carrier experience and trailer tracking systems, engaging directly with C-suite and VP-level leadership. She served as an embedded design and integration advisor during a <strong>confidential $16B merger,</strong> developing executive-facing synthesis frameworks and stakeholder alignment tools throughout a high-stakes transition.</p>
+        <p class="bc">In the social sector, Cara's strategic narrative and program design work helped <strong>EOYDC / New Era</strong> secure a <strong>$500,000 grant</strong> and positioned the organization's leadership for a TED Talk and national visibility campaign. Her civic portfolio includes service design work for the <strong>Mayor of Oakland,</strong> mapping community experience and surfacing barriers to equitable access across municipal programs.</p>
+        <p class="bc">As a cultural strategist, Cara has partnered with <strong>Lamont Bishop Gallery</strong> for 15 years — supporting exhibition experience design, audience development, and institutional positioning. She is also founder of <strong>CLARITY,</strong> an independent design strategy consultancy serving organizations navigating complexity.</p>
+      </div>
+      <div>
+        <span class="ey">Short Bio <span style="font-weight:300;letter-spacing:.04em;text-transform:none;font-size:6.5pt;color:var(--mid);">(for programs &amp; introductions)</span></span>
+        <p class="bc">Cara A. Brown, MBA is a Design Strategist and Service Designer with 15+ years of cross-sector practice. She has advised Fortune 500 executives, guided a $16B merger integration, secured $500K in nonprofit funding, and shaped cultural institutions for national reach. She is founder of CLARITY and is based in Oakland, CA.</p>
+      </div>
+    </div>
+    <div class="bio-col-r">
+      <div class="headshot-ph">
+        <span style="font-size:7pt;font-weight:400;">Headshot</span>
+        <span style="font-size:6.5pt;font-weight:300;">Hi-res available upon request</span>
+      </div>
+      <div>
+        <span class="ey">Education</span>
+        <div class="ctx">
+          <div class="ctx-row"><span class="ctx-l" style="min-width:.85in;">Degree</span><span class="ctx-v">MBA, Design Strategy</span></div>
+          <div class="ctx-row"><span class="ctx-l" style="min-width:.85in;">Institution</span><span class="ctx-v">California College of the Arts</span></div>
+          <div class="ctx-row"><span class="ctx-l" style="min-width:.85in;">Focus</span><span class="ctx-v">Business, design systems, social innovation</span></div>
+        </div>
+      </div>
+      <div>
+        <span class="ey">Career Highlights</span>
+        <ul class="al">
+          <li><strong>Kroger</strong> — Multi-year enterprise service design, C-suite engagement</li>
+          <li><strong>$16B Merger</strong> — Embedded integration advisor (confidential)</li>
+          <li><strong>EOYDC / New Era</strong> — $500K grant, TED Talk positioning</li>
+          <li><strong>City of Oakland</strong> — Civic service design, Mayor's office</li>
+          <li><strong>Lamont Bishop Gallery</strong> — 15-year cultural strategy partnership</li>
+          <li><strong>GardaWorld</strong> — Employee experience, GardaCares program</li>
+          <li><strong>CLARITY</strong> — Independent design strategy practice (founder)</li>
+        </ul>
+      </div>
+      <div>
+        <span class="ey">Sectors</span>
+        <div class="tags">
+          <span class="tag">Enterprise Logistics</span><span class="tag">M&amp;A / Integration</span><span class="tag">Nonprofit</span><span class="tag">Civic / Government</span><span class="tag">Cultural Institutions</span><span class="tag">Consumer Brand</span><span class="tag">Education</span><span class="tag">Health-Adjacent</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pfoot"><span>Cara A. Brown, MBA · Press Kit 2025</span><span>Page 2 of 4 · caraabrown.com</span></div>
+</div>
+
+<!-- PAGE 3 — SELECTED WORK -->
+<div class="page">
+  <div class="abar"></div>
+  <div class="work-hdr">
+    <div class="work-hdr-kicker">Selected Work</div>
+    <div class="work-hdr-title">Six engagements across six sectors.</div>
+    <div class="work-hdr-sub">Enterprise · M&amp;A · Nonprofit · Civic · Cultural · Employee Experience</div>
+  </div>
+  <div class="srow">
+    <div class="sc"><span class="sn">+40%</span><span class="sl">Carrier satisfaction<br>post-redesign · Kroger</span></div>
+    <div class="sc"><span class="sn">$16B</span><span class="sl">Integration scope<br>advised · Confidential</span></div>
+    <div class="sc"><span class="sn">$500K</span><span class="sl">Grant secured<br>EOYDC / New Era</span></div>
+    <div class="sc"><span class="sn">15 yrs</span><span class="sl">Cultural partnership<br>Lamont Bishop</span></div>
+  </div>
+  <div class="work-grid">
+    <div class="wc white">
+      <div class="wc-client">Kroger · Enterprise Logistics</div>
+      <div class="wc-title">Carrier Experience Survey &amp; Trailer Tracking Redesign</div>
+      <p class="wc-desc">Led end-to-end service design research across national logistics operations. Redesigned carrier experience touchpoints, rebuilt survey infrastructure, and introduced trailer tracking improvements with direct C-suite and VP-level alignment.</p>
+      <div class="wc-outcome">Outcome: +40% carrier satisfaction · Systemized data collection · C-suite adoption</div>
+    </div>
+    <div class="wc off">
+      <div class="wc-client">Confidential · M&amp;A Advisory</div>
+      <div class="wc-title">$16B Merger Integration Design</div>
+      <p class="wc-desc">Embedded design strategist during a high-stakes merger integration. Synthesized organizational complexity into executive-ready frameworks, stakeholder alignment tools, and integration roadmaps across a multi-phase transition.</p>
+      <div class="wc-outcome">Outcome: Executive alignment artifacts · Integration narrative · Retained through full transition</div>
+    </div>
+    <div class="wc dark">
+      <div class="wc-client lt">EOYDC / New Era · Nonprofit</div>
+      <div class="wc-title lt">$500K Grant &amp; TED Talk Positioning</div>
+      <p class="wc-desc lt">Developed the strategic narrative and program design that secured a half-million dollar grant for a long-running youth development organization. Simultaneously positioned leadership for a TED Talk and national visibility campaign.</p>
+      <div class="wc-outcome lt">Outcome: $500K grant awarded · TED Talk platform · National audience reach</div>
+    </div>
+    <div class="wc white">
+      <div class="wc-client">City of Oakland · Civic Design</div>
+      <div class="wc-title">Service Design for the Mayor's Office</div>
+      <p class="wc-desc">Mapped community touchpoints and surfaced systemic barriers to equitable access across municipal programs. Facilitated cross-departmental research and synthesized findings into service design recommendations for civic leadership.</p>
+      <div class="wc-outcome">Outcome: Systems map · Policy recommendations · Cross-departmental alignment</div>
+    </div>
+    <div class="wc off">
+      <div class="wc-client">Lamont Bishop Gallery · Cultural Enterprise</div>
+      <div class="wc-title">15-Year Cultural Strategy Partnership</div>
+      <p class="wc-desc">Sustained strategic and brand partnership for a contemporary Black art gallery — from exhibition experience design to audience development, institutional identity, and national positioning over 15 years.</p>
+      <div class="wc-outcome">Outcome: National visibility · Audience growth · Institutional brand coherence</div>
+    </div>
+    <div class="wc dark">
+      <div class="wc-client lt">GardaWorld · Employee Experience</div>
+      <div class="wc-title lt">GardaCares Workplace Program</div>
+      <p class="wc-desc lt">Designed the internal experience and communication architecture for a global security firm's employee care initiative. Aligned operational culture with brand values through journey mapping, content design, and internal launch strategy.</p>
+      <div class="wc-outcome lt">Outcome: Scalable program framework · Internal brand alignment · Global launch</div>
+    </div>
+  </div>
+  <div class="pfoot"><span>Cara A. Brown, MBA · Press Kit 2025</span><span>Page 3 of 4 · caraabrown.com</span></div>
+</div>
+
+<!-- PAGE 4 — SPEAKING, MEDIA & CONTACT -->
+<div class="page">
+  <div class="abar"></div>
+  <div class="media-hdr">
+    <div class="media-hdr-kicker">Speaking &amp; Media</div>
+    <div class="media-hdr-title">Topics, Availability &amp; Media Contact</div>
+  </div>
+  <div class="media-body">
+    <div class="media-col-l">
+      <div>
+        <span class="ey">Speaking Topics</span>
+        <div style="display:flex;flex-direction:column;gap:.1in;">
+          <div class="st">
+            <div class="st-title">The Gap Between What We Say and What We Do</div>
+            <div class="st-desc">How the distance between an organization's stated mission and the lived experience of its people is the most important — and most ignored — design problem in business today.</div>
+            <div class="st-tag">Org Design · Service Design · Leadership</div>
+          </div>
+          <div class="st">
+            <div class="st-title">Design Strategy in the C-Suite</div>
+            <div class="st-desc">What it takes to bring design thinking into executive decision-making — and how design strategists earn a seat at the table without losing their practice identity.</div>
+            <div class="st-tag">Executive Advisory · Design Leadership</div>
+          </div>
+          <div class="st">
+            <div class="st-title">Designing Through Uncertainty: M&amp;A, Change &amp; Complexity</div>
+            <div class="st-desc">Lessons from embedded advisory work inside a $16B merger — how design tools and mindsets help organizations navigate ambiguity and build toward coherence.</div>
+            <div class="st-tag">Change Management · M&amp;A · Complexity</div>
+          </div>
+          <div class="st">
+            <div class="st-title">Social Impact by Design</div>
+            <div class="st-desc">How design strategy and P2P fundraising design unlock nonprofit capacity — from grant narratives to community visibility campaigns that sustain organizations long-term.</div>
+            <div class="st-tag">Nonprofit · Social Impact · P2P Fundraising</div>
+          </div>
+          <div class="st">
+            <div class="st-title">Cross-Sector Fluency as a Design Practice</div>
+            <div class="st-desc">Working across enterprise, civic, cultural, and nonprofit contexts isn't just breadth — it's a method. On what design strategists gain by refusing to specialize too early.</div>
+            <div class="st-tag">Design Education · Practice Building</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="media-col-r">
+      <div>
+        <span class="ey">Press &amp; Visibility</span>
+        <div style="display:flex;flex-direction:column;gap:.09in;">
+          <div class="pi">
+            <div class="pi-outlet">Speaking / Lecture</div>
+            <div class="pi-hed">Crit Bits Design Lecture Series</div>
+            <div class="pi-note">Guest lecturer on design strategy, professional practice, and the MBA path</div>
+          </div>
+          <div class="pi">
+            <div class="pi-outlet">Campaign</div>
+            <div class="pi-hed">P2P Fundraising Design Campaign</div>
+            <div class="pi-note">Peer-to-peer fundraising strategy and design for social impact organizations</div>
+          </div>
+          <div class="pi">
+            <div class="pi-outlet">Thought Leadership</div>
+            <div class="pi-hed">caraabrown.com/blog</div>
+            <div class="pi-note">Essays on design strategy, service design, org complexity, and the future of design practice · Launching April 2026</div>
+          </div>
+          <div class="pi">
+            <div class="pi-outlet">Cultural</div>
+            <div class="pi-hed">Lamont Bishop Gallery</div>
+            <div class="pi-note">15-year strategic partnership · Contemporary Black art · National positioning</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="ey">Media Assets</span>
+        <div class="assets-note">
+          <div class="an-label">Available upon request</div>
+          <p class="an-text">Hi-resolution headshot · Long &amp; short biography · Project case summaries · Speaking rider · Work sample PDF · Portfolio link access</p>
+        </div>
+      </div>
+      <div class="contact-block">
+        <div class="cb-label">Media &amp; Speaking Contact</div>
+        <div class="cb-name">Cara A. Brown, MBA</div>
+        <div class="cb-links">
+          <div class="cb-row"><span class="cb-type">Portfolio</span><span class="cb-val">caraabrown.com</span></div>
+          <div class="cb-row"><span class="cb-type">Consulting</span><span class="cb-val">getclarity.consulting</span></div>
+          <div class="cb-row"><span class="cb-type">LinkedIn</span><span class="cb-val">linkedin.com/in/caraabrown</span></div>
+          <div class="cb-row"><span class="cb-type">Schedule</span><span class="cb-val">Calendly — available via caraabrown.com</span></div>
+        </div>
+      </div>
+      <div>
+        <span class="ey">Formats Available</span>
+        <ul class="al">
+          <li>Keynote (45–60 min)</li>
+          <li>Panel &amp; moderated conversation</li>
+          <li>Workshop / working session (half or full day)</li>
+          <li>Podcast guest &amp; long-form interview</li>
+          <li>Executive advisory sessions</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="outrow">
+    <div class="outlabel">Sectors &amp; Practice Areas</div>
+    <div class="outpills">
+      <span class="pill">Enterprise Logistics</span><span class="pill">M&amp;A Integration</span><span class="pill">Nonprofit Strategy</span><span class="pill">Civic Innovation</span><span class="pill">Cultural Enterprise</span><span class="pill">Service Design</span><span class="pill">Executive Advisory</span><span class="pill">P2P Fundraising</span><span class="pill">Design Education</span>
+    </div>
+  </div>
+  <div class="pfoot"><span>Cara A. Brown, MBA · Press Kit 2025</span><span>Page 4 of 4 · caraabrown.com</span></div>
+</div>
+
+</div>
+</body>
+</html>
